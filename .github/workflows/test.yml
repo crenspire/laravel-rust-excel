@@ -1,0 +1,21 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: "1.99"
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo fmt --all --check
+      # `--all-targets` builds the tests too, which turns on the dev-dependency's
+      # `database-sqlite` driver: `database` alone doesn't compile without a driver.
+      - run: cargo clippy --all-targets -- -D warnings
+      - run: cargo test
