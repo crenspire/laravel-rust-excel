@@ -1,6 +1,6 @@
 [package]
 name = "crenspire-excel"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -23,7 +23,7 @@ name = "crenspire_excel"
 [dependencies]
 # `database` powers query exports, chunked inserts in transactions, and `excel:import`. The
 # application picks the driver feature (`database-sqlite`, `database-postgres` or `database-mysql`).
-laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.4", default-features = false, features = ["database"] }
 calamine = "0.26"
 csv = "1.3"
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
@@ -37,7 +37,7 @@ zip = { version = "=2.2.3", default-features = false }
 tokio = { version = "1", features = ["sync"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.4", default-features = false, features = ["database-sqlite"] }
 serde = { version = "1", features = ["derive"] }
 
 [lints.rust]

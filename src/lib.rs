@@ -38,7 +38,7 @@
 //! })
 //! ```
 //!
-//! The package targets Laravel Rust 0.3, which is in beta, and may break with framework releases.
+//! The package targets Laravel Rust 0.4, which is in beta, and may break with framework releases.
 
 #![warn(missing_docs)]
 

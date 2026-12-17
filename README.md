@@ -1,7 +1,7 @@
 # Excel for Laravel Rust
 
 <!-- crenspire:header -->
-![Laravel Rust 0.3](https://img.shields.io/badge/Laravel%20Rust-0.3-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![Laravel Rust 0.4](https://img.shields.io/badge/Laravel%20Rust-0.4-ff2d20) ![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-dea584) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Go: [crenspire/laravel-go-excel](https://github.com/crenspire/laravel-go-excel).
 
@@ -36,7 +36,7 @@ Also available for Laravel Go: [crenspire/laravel-go-excel](https://github.com/c
 It is the Rust counterpart of the `crenspire/excel` package for Laravel Go, and reads the same environment variables.
 
 > [!WARNING]
-> This package targets Laravel Rust 0.3, which is in beta. It may break with framework releases until Laravel Rust reaches 1.0.
+> This package targets Laravel Rust 0.4, which is in beta. It may break with framework releases until Laravel Rust reaches 1.0.
 
 <a name="installation"></a>
 ## Installation
